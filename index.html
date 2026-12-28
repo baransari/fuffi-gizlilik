@@ -38,11 +38,11 @@ a{color:var(--link)}
 <p><strong>Yaş sorusu:</strong> İlk açılışta bir kez yaşını sorarız. Yazdığın sayıyı saklamayız; yalnızca 13 yaşından küçük olup olmadığını telefonunda tutarız. Bunu reklam şirketlerine çocuk kurallarını bildirmek için kullanırız. Soru cevaplanmadan reklam ağına bağlanılmaz.</p>
 <h2>Reklamlar</h2>
 <p>Reklamlar <strong>Unity LevelPlay (ironSource)</strong> ve <strong>Unity Ads</strong> ile gösterilir. Bu şirketlerin kodları oyunun içindedir ve reklam gösterirken şunları işleyebilir:</p>
-<ul><li>cihaz bilgileri (model, işletim sistemi, dil gibi),</li><li>IP adresi ve ondan çıkarılan yaklaşık konum,</li><li>cihaz tanımlayıcıları (Android’de reklam kimliği bunlara dahil olabilir; iPhone’da izin istemediğimiz için reklam kimliği okunamaz),</li><li>hangi reklamın gösterildiği ve reklamla nasıl etkileşildiği,</li><li>hata ve performans bilgileri.</li></ul>
+<ul><li>cihaz bilgileri (model, işletim sistemi, dil gibi),</li><li>IP adresi ve ondan çıkarılan yaklaşık konum,</li><li>cihaz tanımlayıcıları (Android’de reklam kimliği bunlara dahil olabilir; iPhone’da izin istemediğimiz için reklam kimliği okunamaz),</li><li>hangi reklamın gösterildiği ve reklamla nasıl etkileşildiği,</li><li>oyunda yaptığın satın almalara ilişkin bilgi,</li><li>hata ve performans bilgileri.</li></ul>
 <p>Bu bilgiler reklam göstermek, aynı reklamı çok sık göstermemek, sahtekârlığı önlemek ve ölçüm yapmak için kullanılır. Kişiye özel reklam istemediğimizde de bu bilgilerin bir kısmı toplanmaya devam eder.</p>
 <p>13 yaşından küçük oyuncular için reklam ağına ayrıca çocuk kuralları (COPPA) bildirilir.</p>
 <h2>Satın almalar</h2>
-<p>Ödemeyi <strong>Apple App Store</strong> ya da <strong>Google Play</strong> alır; kart bilgilerini görmeyiz. Satın alma işlemleri için kullanılan <strong>Unity In-App Purchasing</strong> hizmeti, aldığın ürün, işlem bilgisi, bir kullanıcı ve cihaz tanımlayıcısı ile hata bilgilerini işleyebilir. Her satın almadan önce bir büyüğün onayını isteyen bir adım vardır.</p>
+<p>Ödemeyi <strong>Apple App Store</strong> ya da <strong>Google Play</strong> alır; kart bilgilerini görmeyiz. Satın alma işlemleri için kullanılan <strong>Unity In-App Purchasing</strong> hizmeti, aldığın ürün, işlem bilgisi, bir kullanıcı ve cihaz tanımlayıcısı, cihaz bilgileri (model, işletim sistemi, dil gibi), IP adresinden çıkarılan ülke bilgisi ile hata bilgilerini işleyebilir. Her satın almadan önce bir büyüğün onayını isteyen bir adım vardır.</p>
 <h2>Bildirimler</h2>
 <p>İzin verirsen, Fuffi acıktığında ya da kirlendiğinde bildirim gösterilir. Bildirimler telefonun kendisinde kurulur; bir sunucudan gönderilmez. Ayarlar’dan ya da telefonun ayarlarından kapatabilirsin.</p>
 <h2>Bizim gördüklerimiz</h2>
@@ -71,11 +71,11 @@ a{color:var(--link)}
 <p><strong>Age question:</strong> We ask your age once. We do not keep the number; we keep on your phone only whether you are under 13, and use that to apply children’s rules with the ad companies. The game does not connect to the ad network before the question is answered.</p>
 <h2>Ads</h2>
 <p>Ads are shown through <strong>Unity LevelPlay (ironSource)</strong> and <strong>Unity Ads</strong>. Their code is part of the game and may process:</p>
-<ul><li>device information (such as model, operating system and language),</li><li>IP address and the approximate location derived from it,</li><li>device identifiers (on Android this may include the advertising ID; on iPhone the advertising ID cannot be read because we do not ask for that permission),</li><li>which ad was shown and how it was interacted with,</li><li>crash and performance information.</li></ul>
+<ul><li>device information (such as model, operating system and language),</li><li>IP address and the approximate location derived from it,</li><li>device identifiers (on Android this may include the advertising ID; on iPhone the advertising ID cannot be read because we do not ask for that permission),</li><li>which ad was shown and how it was interacted with,</li><li>information about purchases you make in the game,</li><li>crash and performance information.</li></ul>
 <p>This is used to show ads, limit how often an ad repeats, prevent fraud and measure performance. Some of this information is still collected when ads are not personalised.</p>
 <p>For players under 13 we also pass children’s privacy rules (COPPA) to the ad network.</p>
 <h2>Purchases</h2>
-<p>Payment is taken by the <strong>Apple App Store</strong> or <strong>Google Play</strong>; we never see your card details. <strong>Unity In-App Purchasing</strong>, used to process purchases, may handle the item bought, transaction information, a user and device identifier and diagnostic data. A grown-up check appears before every purchase.</p>
+<p>Payment is taken by the <strong>Apple App Store</strong> or <strong>Google Play</strong>; we never see your card details. <strong>Unity In-App Purchasing</strong>, used to process purchases, may handle the item bought, transaction information, a user and device identifier, device information (such as model, operating system and language), the country worked out from your IP address, and diagnostic data. A grown-up check appears before every purchase.</p>
 <h2>Notifications</h2>
 <p>If you allow them, you are told when Fuffi is hungry or dirty. They are scheduled on your phone, not sent from a server. You can turn them off in the game’s Settings or in your phone’s settings.</p>
 <h2>What we see</h2>
